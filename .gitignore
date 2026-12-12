@@ -1,0 +1,6 @@
+# Dataset is not included: download it from Kaggle or Microsoft (see README)
+azure_pdm/
+*.csv
+__pycache__/
+*.pyc
+.DS_Store
